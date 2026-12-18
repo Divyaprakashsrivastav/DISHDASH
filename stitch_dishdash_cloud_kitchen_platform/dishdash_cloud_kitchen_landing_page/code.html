@@ -1,0 +1,627 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DishDash — Home Kitchens, Delivered to Your Doorstep</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-vermilion': '#E03A00',
+        'brand-forest': '#1E4D3B',
+        'light-primary': '#AD2B00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D93800',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#396754',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BBEED5',
+        'light-on-secondary-container': '#204F3D',
+        'light-tertiary': '#0055C7',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006CF9',
+        'light-on-tertiary-container': '#FEFCFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#281813',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#F2D3CC',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FFE9E4',
+        'light-surface-container-high': '#FFE2DB',
+        'light-surface-container-highest': '#FBDCD4',
+        'light-on-surface': '#281813',
+        'light-surface-variant': '#FFDBD1',
+        'light-on-surface-variant': '#5C4039',
+        'light-outline': '#906F67',
+        'light-outline-variant': '#E5BEB4',
+        'light-inverse-surface': '#3F2C27',
+        'light-inverse-on-surface': '#FFEDE9',
+        'light-inverse-primary': '#FFB5A1',
+        'dark-primary': '#FFB5A1',
+        'dark-on-primary': '#601400',
+        'dark-primary-container': '#FF5626',
+        'dark-on-primary-container': '#1A0200',
+        'dark-secondary': '#A0D1B9',
+        'dark-on-secondary': '#033827',
+        'dark-secondary-container': '#204F3D',
+        'dark-on-secondary-container': '#8FC0A8',
+        'dark-tertiary': '#B0C6FF',
+        'dark-on-tertiary': '#002C6F',
+        'dark-tertiary-container': '#578CFF',
+        'dark-on-tertiary-container': '#00071F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1F0F0B',
+        'dark-on-background': '#FBDCD4',
+        'dark-surface': '#1F0F0B',
+        'dark-surface-dim': '#1F0F0B',
+        'dark-surface-bright': '#48352F',
+        'dark-surface-container-lowest': '#190A07',
+        'dark-surface-container-low': '#281813',
+        'dark-surface-container': '#2C1B17',
+        'dark-surface-container-high': '#382621',
+        'dark-surface-container-highest': '#43302B',
+        'dark-on-surface': '#FBDCD4',
+        'dark-surface-variant': '#5C4039',
+        'dark-on-surface-variant': '#E5BEB4',
+        'dark-outline': '#AC8980',
+        'dark-outline-variant': '#5C4039',
+        'dark-inverse-surface': '#FBDCD4',
+        'dark-inverse-on-surface': '#3F2C27',
+        'dark-inverse-primary': '#B22C00',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Proza Libre"', 'sans-serif'],
+        'body': ['"Proza Libre"', 'sans-serif'],
+        'label': ['"Proza Libre"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <img src="images/image_1.png" alt="DishDash logo" class="w-10 h-10 object-contain rounded">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">DishDash</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#kitchens" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Kitchens</span>
+          </a>
+          <a href="#empowerment" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home Chefs</span>
+          </a>
+          <a href="#pricing" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Fair Pricing</span>
+          </a>
+          <a href="#waitlist" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Waitlist</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#waitlist" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-secondary text-light-on-secondary hover:bg-light-on-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Open Your Kitchen</span>
+          </a>
+          <a href="#kitchens" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="shrink-0 inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Browse Kitchens</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+
+      <!-- Full-Bleed Warm Hero Banner with Floating Order / Waitlist Card -->
+      <section class="relative bg-light-inverse-surface text-light-inverse-on-surface overflow-hidden">
+        <div class="absolute inset-0">
+          <img src="images/image_2.png" alt="Freshly cooked home kitchen dishes served on a warm sunlit table" class="w-full h-full object-cover opacity-55">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-inverse-surface via-light-inverse-surface/85 to-light-inverse-surface/40"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-page-margin py-16 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="inline-flex">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">verified</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">100% Verified Home Cloud Kitchens</span>
+              </span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">Home-cooked meals, delivered from neighbors you trust.</h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-inverse-on-surface max-w-prose text-pretty">Order authentic daily meals straight from certified home kitchens in your neighborhood, or launch your own zero-overhead cloud kitchen with fair payouts.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-inverse-primary" aria-hidden="true">schedule</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-inverse-on-surface tabular-nums">22–30 min doorstep delivery</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-inverse-primary" aria-hidden="true">handshake</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-inverse-on-surface tabular-nums">0% chef fee for 90 days</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Order / Partner Card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-2 gap-gutter-xs p-1 rounded bg-light-surface-container-low" role="tablist" aria-label="Choose your DishDash path">
+                <button type="button" role="tab" aria-selected="true" id="tab-order" onclick="switchHeroTab(&#39;order&#39;)" class="py-2 px-2 sm:px-3 rounded font-label text-label-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change">Order Food</button>
+                <button type="button" role="tab" aria-selected="false" id="tab-chef" onclick="switchHeroTab(&#39;chef&#39;)" class="py-2 px-2 sm:px-3 rounded font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Open a Kitchen</button>
+              </div>
+
+              <!-- Order Panel -->
+              <form id="panel-order" onsubmit="handleHeroSubmit(event, &#39;order&#39;)" class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 class="font-headline text-headline-md text-light-on-surface">Get home food at your doorstep</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-balance">See which verified home kitchens are cooking fresh near you right now.</p>
+                </div>
+
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Your Neighborhood or Pincode</span>
+                  <div class="relative flex items-center">
+                    <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 pointer-events-none">location_on</span>
+                    <input id="hero-location-input" type="text" required placeholder="e.g. Indiranagar, 560038" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                  </div>
+                </label>
+
+                <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">restaurant</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Browse Nearby Kitchens</span>
+                </button>
+              </form>
+
+              <!-- Chef Partner Panel -->
+              <form id="panel-chef" hidden onsubmit="handleHeroSubmit(event, &#39;chef&#39;)" class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 class="font-headline text-headline-md text-light-on-surface">Turn your kitchen into a brand</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">We handle hygiene onboarding, packaging, and doorstep riders—you keep the craft and profit.</p>
+                </div>
+
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Your Name or Specialty Dish</span>
+                  <input id="hero-chef-input" type="text" required placeholder="e.g. Sunita&#39;s Coastal Curries" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                </label>
+
+                <button type="submit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-secondary text-light-on-secondary hover:bg-light-on-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">storefront</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Apply to Open a Kitchen</span>
+                </button>
+              </form>
+
+              <p id="hero-feedback" hidden class="font-body text-body-sm text-light-on-secondary-container bg-light-secondary-container px-gutter-md py-2 rounded" role="status"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Horizontal Categories & Featured Local Kitchens -->
+      <section id="kitchens" class="max-w-7xl mx-auto w-full px-page-margin py-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Fresh from neighborhood kitchens</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">Small-batch menus cooked to order by verified local chefs—never reheated in a mega-warehouse.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter kitchens by category">
+            <button type="button" onclick="filterKitchens(&#39;all&#39;, this)" class="filter-chip px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-primary text-light-on-primary transition-colors duration-state-change">All Kitchens</button>
+            <button type="button" onclick="filterKitchens(&#39;south-indian&#39;, this)" class="filter-chip px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">South Indian</button>
+            <button type="button" onclick="filterKitchens(&#39;biryani&#39;, this)" class="filter-chip px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">Clay-Pot Biryani</button>
+            <button type="button" onclick="filterKitchens(&#39;tiffin&#39;, this)" class="filter-chip px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">Daily Tiffins</button>
+          </div>
+        </div>
+
+        <div id="kitchen-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Kitchen Card 1 -->
+          <article data-category="south-indian" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="kitchen-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary overflow-hidden flex flex-col transition-colors duration-state-change">
+            <div class="relative aspect-[4/3] bg-light-surface-container-high overflow-hidden">
+              <img src="images/image_3.png" alt="Crispy golden masala dosa with coconut chutney and sambar" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                    <span class="w-2 h-2 rounded-full bg-light-secondary"></span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Women-Led Kitchen</span>
+                  </span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">4.9 ★</span>
+                </div>
+                <header>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Amma&#39;s Spice Pantry</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Chef Lakshmi • Indiranagar</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Stone-ground dosa batter, ghee roast specials, and slow-simmered drumstick sambar.</p>
+              </div>
+              <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">22–28 min • ₹180 for two</span>
+                <a href="#waitlist" class="font-label text-label-lg text-light-primary hover:underline">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kitchen Card 2 -->
+          <article data-category="biryani" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="kitchen-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary overflow-hidden flex flex-col transition-colors duration-state-change">
+            <div class="relative aspect-[4/3] bg-light-surface-container-high overflow-hidden">
+              <img src="images/image_4.png" alt="Saffron and herb biryani served in a clay handi pot" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                    <span class="w-2 h-2 rounded-full bg-light-secondary"></span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Verified Home Chef</span>
+                  </span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">4.8 ★</span>
+                </div>
+                <header>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Noor&#39;s Hearth &amp; Clay</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Chef Rafi • Koramangala</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Aromatic saffron dum biryani sealed in clay handis with roasted garlic raita.</p>
+              </div>
+              <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">25–32 min • ₹260 for two</span>
+                <a href="#waitlist" class="font-label text-label-lg text-light-primary hover:underline">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kitchen Card 3 -->
+          <article data-category="tiffin" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="kitchen-card h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary overflow-hidden flex flex-col transition-colors duration-state-change">
+            <div class="relative aspect-[4/3] bg-light-surface-container-high overflow-hidden">
+              <img src="images/image_5.png" alt="Wholesome homemade daily tiffin thali with dal, vegetables, and rotis" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                    <span class="w-2 h-2 rounded-full bg-light-secondary"></span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Daily Tiffin Club</span>
+                  </span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">4.9 ★</span>
+                </div>
+                <header>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Kavya&#39;s Daily Tiffin</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Chef Ananya • HSR Layout</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Balanced weekday lunches with hand-rolled phulkas, yellow dal tadka, and seasonal sabzi.</p>
+              </div>
+              <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">18–24 min • ₹150 for two</span>
+                <a href="#waitlist" class="font-label text-label-lg text-light-primary hover:underline">Order</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- "Meet the Home Chefs" Portrait-Led Empowerment Section -->
+      <section id="empowerment" class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="self-start inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">volunteer_activism</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Built for Home-Chef Empowerment</span>
+            </span>
+
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Every order funds a local culinary entrepreneur</h2>
+
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">Traditional delivery apps take up to 30% in commissions and bury independent cooks under paid ads. DishDash gives home chefs free FSSAI onboarding, compostable packaging, and guaranteed neighborhood visibility.</p>
+
+            <div class="grid grid-cols-3 gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-light-primary tabular-nums">0%</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Platform fee for first 90 days</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-light-secondary tabular-nums">24 hr</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Direct bank payouts</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-light-on-surface tabular-nums">100%</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Recipe &amp; pricing control</span>
+              </div>
+            </div>
+
+            <div class="pt-gutter-xs">
+              <a href="#waitlist" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-secondary text-light-on-secondary hover:bg-light-on-secondary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Open Your Kitchen</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg items-stretch">
+            <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+              <div class="aspect-[3/4] bg-light-surface-container-high overflow-hidden">
+                <img src="images/image_6.png" alt="Chef Ananya smiling in her bright home kitchen" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-light-on-surface">Ananya Deshmukh</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">&#34;I started with 12 lunch tiffins a day from my apartment kitchen. DishDash handled my food safety license and riders from day one.&#34;</p>
+              </div>
+            </article>
+
+            <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+              <div class="aspect-[3/4] bg-light-surface-container-high overflow-hidden">
+                <img src="images/image_7.png" alt="Chef Rafi garnishing a freshly cooked dish in his cloud kitchen" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-light-on-surface">Rafi Ahmed</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">&#34;With zero upfront rent and instant payouts, I turned my family&#39;s weekend biryani recipe into a full-time neighborhood kitchen.&#34;</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Transparent Pricing & Zero-Commission Comparison + Waitlist -->
+      <section id="pricing" class="max-w-7xl mx-auto w-full px-page-margin py-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Transparent pricing that keeps kitchens thriving</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">No hidden marketing deductions, no surprise penalties. Compare how DishDash treats home chefs versus legacy aggregators.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Comparison Table -->
+          <div class="lg:col-span-7 rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <div class="grid grid-cols-3 bg-light-surface-container-low border-b border-light-outline-variant px-gutter-md md:px-gutter-lg py-gutter-md gap-gutter-sm">
+              <span class="font-label text-label-lg text-light-on-surface">What matters</span>
+              <span class="font-label text-label-lg text-light-primary">DishDash</span>
+              <span class="font-label text-label-lg text-light-on-surface-variant">Legacy Apps</span>
+            </div>
+            <div class="divide-y divide-light-outline-variant flex-1">
+              <div class="grid grid-cols-3 px-gutter-md md:px-gutter-lg py-gutter-md items-center gap-gutter-sm">
+                <span class="font-body text-body-sm md:text-body-md text-light-on-surface">Commission rate</span>
+                <span class="font-mono text-mono-md text-light-secondary tabular-nums">0% (90 days), then 8%</span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">25% – 32%</span>
+              </div>
+              <div class="grid grid-cols-3 px-gutter-md md:px-gutter-lg py-gutter-md items-center gap-gutter-sm">
+                <span class="font-body text-body-sm md:text-body-md text-light-on-surface">Kitchen setup cost</span>
+                <span class="font-body text-body-sm md:text-body-md text-light-on-surface">Cook from home</span>
+                <span class="font-body text-body-sm md:text-body-md text-light-on-surface-variant">Commercial lease</span>
+              </div>
+              <div class="grid grid-cols-3 px-gutter-md md:px-gutter-lg py-gutter-md items-center gap-gutter-sm">
+                <span class="font-body text-body-sm md:text-body-md text-light-on-surface">Hygiene &amp; FSSAI</span>
+                <span class="font-body text-body-sm md:text-body-md text-light-on-surface">Guided free onboarding</span>
+                <span class="font-body text-body-sm md:text-body-md text-light-on-surface-variant">Self-managed</span>
+              </div>
+              <div class="grid grid-cols-3 px-gutter-md md:px-gutter-lg py-gutter-md items-center gap-gutter-sm">
+                <span class="font-body text-body-sm md:text-body-md text-light-on-surface">Chef payouts</span>
+                <span class="font-mono text-mono-md text-light-secondary tabular-nums">Next-day direct</span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">7–14 days</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Waitlist & Partner Application Card -->
+          <div id="waitlist" class="lg:col-span-5 rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-md text-light-on-surface">Join the DishDash waitlist</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Launching neighborhood by neighborhood. Reserve early access to order meals or open your home cloud kitchen.</p>
+            </div>
+
+            <form onsubmit="handleWaitlistSubmit(event)" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <label class="flex items-center gap-gutter-sm p-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer">
+                  <input type="radio" name="role" value="diner" checked class="text-light-primary focus:ring-light-primary">
+                  <span class="font-label text-label-sm text-light-on-surface">I&#39;m a Diner</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm p-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer">
+                  <input type="radio" name="role" value="chef" class="text-light-secondary focus:ring-light-secondary">
+                  <span class="font-label text-label-sm text-light-on-surface">I&#39;m a Home Chef</span>
+                </label>
+              </div>
+
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Email Address</span>
+                <div class="relative flex items-center">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 pointer-events-none">mail</span>
+                  <input id="waitlist-email" type="email" required placeholder="you@neighborhood.com" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                </div>
+              </label>
+
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Join Early Access Waitlist</span>
+              </button>
+
+              <p id="waitlist-feedback" hidden class="font-body text-body-sm text-light-on-secondary-container bg-light-secondary-container px-gutter-md py-2 rounded" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-12 grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="images/image_1.png" alt="DishDash logo" class="w-8 h-8 object-contain rounded">
+            <span class="font-headline text-headline-md text-light-on-surface">DishDash</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant max-w-sm">A neighborhood cloud kitchen marketplace delivering home-cooked meals to your doorstep while empowering independent home chefs.</p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h4 class="font-label text-label-lg text-light-on-surface">For Diners</h4>
+          <a href="#kitchens" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Browse Kitchens</a>
+          <a href="#kitchens" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Daily Tiffin Plans</a>
+          <a href="#waitlist" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Join Waitlist</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h4 class="font-label text-label-lg text-light-on-surface">For Home Chefs</h4>
+          <a href="#empowerment" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Empowerment Program</a>
+          <a href="#pricing" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Zero-Commission Launch</a>
+          <a href="#waitlist" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Open Your Kitchen</a>
+        </div>
+      </div>
+      <div class="border-t border-light-outline-variant py-gutter-md px-page-margin max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <span class="font-body text-body-sm text-light-on-surface-variant">© 2026 DishDash Cloud Kitchens. All rights reserved.</span>
+        <span class="font-mono text-mono-md text-light-on-surface-variant">Fresh • Local • Fair</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function switchHeroTab(tab) {
+      const orderBtn = document.getElementById('tab-order');
+      const chefBtn = document.getElementById('tab-chef');
+      const orderPanel = document.getElementById('panel-order');
+      const chefPanel = document.getElementById('panel-chef');
+      const feedback = document.getElementById('hero-feedback');
+      feedback.hidden = true;
+
+      if (tab === 'order') {
+        orderBtn.setAttribute('aria-selected', 'true');
+        chefBtn.setAttribute('aria-selected', 'false');
+        orderBtn.className = 'py-2 px-3 rounded font-label text-label-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change';
+        chefBtn.className = 'py-2 px-3 rounded font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+        orderPanel.hidden = false;
+        chefPanel.hidden = true;
+      } else {
+        chefBtn.setAttribute('aria-selected', 'true');
+        orderBtn.setAttribute('aria-selected', 'false');
+        chefBtn.className = 'py-2 px-3 rounded font-label text-label-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change';
+        orderBtn.className = 'py-2 px-3 rounded font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+        chefPanel.hidden = false;
+        orderPanel.hidden = true;
+      }
+    }
+
+    function handleHeroSubmit(event, mode) {
+      event.preventDefault();
+      const feedback = document.getElementById('hero-feedback');
+      if (mode === 'order') {
+        const loc = document.getElementById('hero-location-input').value.trim();
+        feedback.textContent = 'Showing verified home kitchens delivering to ' + (loc || 'your area') + ' in 22–30 min.';
+        feedback.hidden = false;
+        document.getElementById('kitchens').scrollIntoView({ behavior: 'smooth' });
+      } else {
+        const name = document.getElementById('hero-chef-input').value.trim();
+        feedback.textContent = 'Great! We reserved a 0%-commission onboarding spot for ' + (name || 'your kitchen') + '.';
+        feedback.hidden = false;
+      }
+    }
+
+    function filterKitchens(category, btn) {
+      const chips = document.querySelectorAll('.filter-chip');
+      chips.forEach((chip) => {
+        chip.className = 'filter-chip px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change';
+      });
+      btn.className = 'filter-chip px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-primary text-light-on-primary transition-colors duration-state-change';
+
+      const cards = document.querySelectorAll('.kitchen-card');
+      cards.forEach((card) => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.hidden = false;
+        } else {
+          card.hidden = true;
+        }
+      });
+    }
+
+    function handleWaitlistSubmit(event) {
+      event.preventDefault();
+      const email = document.getElementById('waitlist-email').value.trim();
+      const role = document.querySelector('input[name="role"]:checked').value;
+      const feedback = document.getElementById('waitlist-feedback');
+      if (role === 'chef') {
+        feedback.textContent = 'Application started for ' + email + '. Our home-chef onboarding team will reach out within 24 hours.';
+      } else {
+        feedback.textContent = 'You are on the DishDash diner waitlist (' + email + '). We will notify you as soon as nearby kitchens open.';
+      }
+      feedback.hidden = false;
+    }
+  </script>
+
+
+</body></html>
